@@ -1,0 +1,6 @@
+{
+  "name": "Bangla Calendar",
+  "description": "Bangla & English Calendar Android app with official Bangladesh Bangla calendar conversion, public & religious holidays, personal event reminders, glassmorphism UI, and home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

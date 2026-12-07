@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Bangla Calendar</string>
+    <string name="widget_description">Displays today\'s Bangla and English dates in a frosted glass card</string>
+    <string name="notification_channel_name">Event Reminders</string>
+    <string name="notification_channel_desc">Local offline reminders for your scheduled personal events</string>
+</resources>
